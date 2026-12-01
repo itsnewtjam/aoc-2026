@@ -1,0 +1,9 @@
+{
+    "name": "itsnewtjam/aoc-2026",
+    "autoload": {
+        "psr-4": {
+            "Itsnewtjam\\Aoc2026\\": "src/"
+        }
+    },
+    "require": {}
+}
