@@ -29,8 +29,8 @@ class Frame {
     }
   }
 
-  public function getInput(int $day, int $part): string {
-    $path = "./inputs/d{$day}p{$part}.txt";
+  public function getInput(int $day): string {
+    $path = "./inputs/day{$day}.txt";
     return file_exists($path) ? file_get_contents($path) : '';
   }
 

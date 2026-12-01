@@ -31,7 +31,7 @@ cp src/Days/Day1.php src/Days/Day2.php
 +   public int $day = 2;
 ```
 
-3. Add your puzzle input to `inputs/d2p1.txt` and `inputs/d2p2.txt`
+3. Add your puzzle input to `inputs/day2.txt`
 
 ## Commands
 
@@ -52,9 +52,9 @@ php -S localhost:1337
 
 ## Progress
 
-⭐ Total stars: 0/24
+⭐ Total stars: 2/24
 
-- [ ] Day 1
+- [x] Day 1
 - [ ] Day 2
 - [ ] Day 3
 - [ ] Day 4

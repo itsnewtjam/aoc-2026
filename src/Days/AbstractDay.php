@@ -17,13 +17,14 @@ abstract class AbstractDay {
   abstract public function part2(string $input): string;
 
   public function render(): void {
+    $input = $this->frame->getInput($this->day);
     echo "PART 1";
     $this->newline();
-    echo $this->part1($this->frame->getInput($this->day, 1));
+    echo $this->part1($input);
     $this->newline();
     echo "PART 2";
     $this->newline();
-    echo $this->part2($this->frame->getInput($this->day, 2));
+    echo $this->part2($input);
   }
 
   public function newline(): void {
