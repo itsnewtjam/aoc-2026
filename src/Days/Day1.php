@@ -3,8 +3,6 @@ declare(strict_types=1);
 
 namespace Itsnewtjam\Aoc2026\Days;
 
-use Itsnewtjam\Aoc2026\Days\AbstractDay;
-
 class Day1 extends AbstractDay {
   public int $day = 1;
 
