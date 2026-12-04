@@ -5,6 +5,6 @@ require_once 'vendor/autoload.php';
 
 use Itsnewtjam\Aoc2026\Util\Frame;
 
-$frame = new Frame(2, $argv ?? []);
+$frame = new Frame(3, $argv ?? []);
 
 $frame->display();
