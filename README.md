@@ -52,7 +52,7 @@ php -S localhost:1337
 
 ## Progress
 
-⭐ Total stars: 12/24
+⭐ Total stars: 13/24
 
 - [x] Day 1
 - [x] Day 2
